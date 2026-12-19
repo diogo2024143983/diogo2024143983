@@ -26,8 +26,8 @@ Gosto de construir aplicações completas: do backend à app móvel, passando po
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**CityFix**](https://github.com/diogo2024143983/TrabalhoAMOV) | App Android para reportar e acompanhar ocorrências no espaço público, com localização, multimédia e chat com os serviços municipais. | Kotlin · Jetpack Compose · Firebase |
-| [**MyHotels**](https://github.com/diogo2024143983/TrabalhoPWEB) | Plataforma de reservas para uma cadeia de hotéis, com arquitetura em camadas e autenticação por roles. | C# · ASP.NET Core · EF Core |
-| [**U-Fetch**](https://github.com/diogo2024143983/TrabalhoFlutter) | App de notícias em Flutter que consome a API REST da GNews. | Dart · Flutter |
+| [**CityFix**](https://github.com/diogo2024143983/cityfix-android) | App Android para reportar e acompanhar ocorrências no espaço público, com localização, multimédia e chat com os serviços municipais. | Kotlin · Jetpack Compose · Firebase |
+| [**MyHotels**](https://github.com/diogo2024143983/myhotels-aspnet) | Plataforma de reservas para uma cadeia de hotéis, com arquitetura em camadas e autenticação por roles. | C# · ASP.NET Core · EF Core |
+| [**U-Fetch**](https://github.com/diogo2024143983/u-fetch-flutter) | App de notícias em Flutter que consome a API REST da GNews. | Dart · Flutter |
 | [**Scraper de preços**](https://github.com/diogo2024143983/scraper) | Compara preços de produtos em cinco supermercados portugueses, com saída em JSON. | Python |
-| [**Sistema distribuído (SO2)**](https://github.com/diogo2024143983/TrabalhoSO2) | Aplicação cliente/servidor em Win32 com comunicação entre processos e sincronização. | C · Win32 API |
+| [**Placares de alertas**](https://github.com/diogo2024143983/placares-alertas-win32) | Servidor central, placares e monitor com GUI que comunicam por named pipes, com sincronização entre processos. | C · Win32 API |
